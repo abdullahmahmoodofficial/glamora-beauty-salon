@@ -1,0 +1,184 @@
+<!doctype html>
+<!--
+  Glamora Beauty Salon — Website #31 of the 100 Websites Challenge
+  Built by Abdullah Mahmood. See README.md for details.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Services &amp; Prices — Glamora Beauty Salon, Lahore | #31</title>
+<meta name="description" content="Glamora Beauty Salon services and prices: haircuts, hair colour, keratin, facials, waxing, manicure & pedicure, bridal and party makeup in Johar Town, Lahore." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+<div class="notice-strip">
+  <div class="wrap">
+    <span><span class="pulse"></span>&nbsp; <b>First Visit Offer</b> — 20% off your first facial at Glamora.</span>
+    <span>Book now: <a href="tel:+923003456789">0300 345 6789</a></span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html" aria-label="Glamora Beauty Salon home">
+      <span class="logo-mark" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="#fff"><path d="M12 2C9 5 6 8.2 6 12a6 6 0 0 0 12 0c0-3.8-3-7-6-10Zm0 17.5A4.5 4.5 0 0 1 7.5 15c.6.3 1.4.5 2.3.5 1 0 1.9-.3 2.7-.9l-.4 2.9a2.2 2.2 0 0 0 4.4 0l-.3-2.2a5 5 0 0 1-4.2 4.7Z"/></svg>
+      </span>
+      <span><b>Glamora</b><small>BEAUTY SALON</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="index.html" data-page="index">Home</a>
+      <a href="services.html" data-page="services" class="active">Services</a>
+      <a href="stylists.html" data-page="stylists">Stylists</a>
+      <a href="booking.html" data-page="booking">Booking</a>
+      <a href="about.html" data-page="about">About</a>
+      <a href="contact.html" data-page="contact">Contact</a>
+    </nav>
+    <span class="challenge-tag">100 WEBSITES CHALLENGE · #31</span>
+    <a class="btn btn-primary" href="booking.html">Book an Appointment</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
+  </div>
+</header>
+
+<main id="top">
+<div class="page-hero">
+  <div class="wrap">
+    <span class="chip">Services &amp; Prices</span>
+    <h1>Every treatment, one clear price</h1>
+    <p class="lead">Nine signature services across hair, skin, nails and makeup — all with branded products, sterilised tools and expert hands. Filter by what you need, then book in two minutes.</p>
+  </div>
+</div>
+
+<section class="block" style="padding-top:34px">
+  <div class="wrap">
+    <div class="filter-bar">
+      <span class="filter-label">Filter by:</span>
+      <button class="filter-btn active" data-filter="all">All Services</button>
+      <button class="filter-btn" data-filter="hair">Hair</button>
+      <button class="filter-btn" data-filter="skin">Skin</button>
+      <button class="filter-btn" data-filter="nails">Nails</button>
+      <button class="filter-btn" data-filter="makeup">Makeup</button>
+    </div>
+    <p class="filter-note" id="filterNote">Showing all 9 services — every price is fixed, with no hidden charges.</p>
+
+    <div class="svc-grid" id="svcGrid">
+      <article class="svc" data-cat="hair">
+        <div class="icon"><span style="font-size:26px" aria-hidden="true">💇‍♀️</span></div>
+        <h3>Haircut &amp; Styling</h3>
+        <p>A fresh cut and blow-dry, shaped to your face — with a relaxing hair wash included.</p>
+        <ul><li>60 minutes</li><li>Wash &amp; blow-dry included</li><li>All hair types welcome</li></ul>
+        <div class="price">Rs. 2,500</div>
+      </article>
+      <article class="svc" data-cat="hair">
+        <div class="icon"><span style="font-size:26px" aria-hidden="true">🎨</span></div>
+        <h3>Hair Colour &amp; Highlights</h3>
+        <p>Full colour, balayage or highlights with premium colour — plus a free patch test before we begin.</p>
+        <ul><li>2 hours</li><li>Free patch test included</li><li>Colour care advice after</li></ul>
+        <div class="price">Rs. 8,000</div>
+      </article>
+      <article class="svc" data-cat="hair">
+        <div class="icon"><span style="font-size:26px" aria-hidden="true">✨</span></div>
+        <h3>Keratin Treatment</h3>
+        <p>Silky, frizz-free hair for months — a deep keratin smoothing treatment for all hair types.</p>
+        <ul><li>2.5 hours</li><li>Lasts 3–4 months</li><li>Sulphate-free aftercare kit</li></ul>
+        <div class="price">Rs. 12,000</div>
+      </article>
+      <article class="svc amber" data-cat="skin">
+        <div class="icon"><span style="font-size:26px" aria-hidden="true">🌸</span></div>
+        <h3>Signature Facial</h3>
+        <p>Our classic deep-cleansing facial — cleansing, exfoliation, massage and a soothing mask.</p>
+        <ul><li>60 minutes</li><li>Suits all skin types</li><li>Free skin consultation</li></ul>
+        <div class="price">Rs. 5,000</div>
+      </article>
+      <article class="svc amber" data-cat="skin">
+        <div class="icon"><span style="font-size:26px" aria-hidden="true">💧</span></div>
+        <h3>HydraGlow Facial</h3>
+        <p>Deep hydration and gentle exfoliation for an instant, healthy glow that lasts for weeks.</p>
+        <ul><li>75 minutes</li><li>Instant visible glow</li><li>Free skin consultation</li></ul>
+        <div class="price">Rs. 7,500</div>
+      </article>
+      <article class="svc" data-cat="skin">
+        <div class="icon"><span style="font-size:26px" aria-hidden="true">🧴</span></div>
+        <h3>Full Body Waxing</h3>
+        <p>Gentle, hygienic full-body waxing with soothing aftercare lotion and single-use strips.</p>
+        <ul><li>45 minutes</li><li>Single-use strips</li><li>Soothing aftercare included</li></ul>
+        <div class="price">Rs. 4,000</div>
+      </article>
+      <article class="svc" data-cat="nails">
+        <div class="icon"><span style="font-size:26px" aria-hidden="true">💅</span></div>
+        <h3>Manicure &amp; Pedicure</h3>
+        <p>Neat, polished nails and soft, pampered hands and feet — with a relaxing massage.</p>
+        <ul><li>60 minutes</li><li>Massage included</li><li>Nail art available (+ Rs. 800)</li></ul>
+        <div class="price">Rs. 3,500</div>
+      </article>
+      <article class="svc amber" data-cat="makeup">
+        <div class="icon"><span style="font-size:26px" aria-hidden="true">👰</span></div>
+        <h3>Bridal Makeup</h3>
+        <p>Your big day, flawless from morning to midnight — trial session and hair styling included.</p>
+        <ul><li>3 hours</li><li>Trial session included</li><li>Hair styling &amp; dupatta setting</li></ul>
+        <div class="price">Rs. 25,000</div>
+      </article>
+      <article class="svc" data-cat="makeup">
+        <div class="icon"><span style="font-size:26px" aria-hidden="true">💄</span></div>
+        <h3>Party Makeup</h3>
+        <p>Glamorous evening makeup for weddings, dinners and events — long-lasting and photo-ready.</p>
+        <ul><li>90 minutes</li><li>False lashes included</li><li>Hair styling available</li></ul>
+        <div class="price">Rs. 10,000</div>
+      </article>
+    </div>
+
+    <div class="vax-note" style="margin-top:28px">
+      <b>Good to know:</b> Bridal bookings need at least 7 days' notice, and a 50% advance confirms your date. Every service includes a free consultation — tell us what you want, and we will suggest what suits you best. Walk-ins are welcome, but booking ahead guarantees your stylist.
+    </div>
+    <p style="text-align:center;margin-top:26px"><a class="btn btn-primary" href="booking.html">Book Your Service →</a></p>
+  </div>
+</section>
+
+<!-- BANNER -->
+<section class="block alt" style="padding-top:0">
+  <div class="wrap">
+    <div class="vax-banner">
+      <img src="assets/img/img-06.jpg" alt="Makeup artist applying bridal makeup at Glamora" />
+      <div class="overlay">
+        <div>
+          <h3>Bridal season is here — book early</h3>
+          <p>Our bridal calendar fills fast. Book your trial session today and secure your wedding date with Glamora.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>Glamora Beauty Salon</h4>
+        <p>Expert hair, skin, nails and bridal makeup in Lahore. Look beautiful. Feel even better.</p>
+        <p style="margin-top:14px"><b style="color:#fff">Salon Reception:</b><br /><a href="tel:+923003456789" style="display:inline;font-size:19px;font-weight:800;color:#fff">0300 345 6789</a></p>
+      </div>
+      <div><h4>Services</h4>
+        <a href="services.html">Haircut &amp; Styling</a><a href="services.html">Hair Colour &amp; Keratin</a><a href="services.html">Facials &amp; Skin Care</a><a href="services.html">Manicure &amp; Pedicure</a><a href="services.html">Bridal &amp; Party Makeup</a>
+      </div>
+      <div><h4>Salon</h4>
+        <a href="stylists.html">Meet Our Stylists</a><a href="booking.html">Book an Appointment</a><a href="about.html">Packages &amp; FAQs</a><a href="contact.html">Hours &amp; Location</a>
+      </div>
+      <div><h4>Contact</h4>
+        <a href="tel:+923003456789">0300 345 6789</a><a href="mailto:hello@glamora.pk">hello@glamora.pk</a><a href="contact.html">1st Floor, Plaza 7, Main Boulevard, Johar Town, Lahore</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Glamora Beauty Salon. All rights reserved.</span>
+      <span>Website #31 — 100 Websites Challenge · Built by Abdullah Mahmood</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/script.js" defer></script>
+</body>
+</html>
